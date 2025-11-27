@@ -1,0 +1,156 @@
+
+body {
+  margin: 0;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #e0e0e0;
+  display: flex;
+  justify-content: center;
+  padding: 40px;
+}
+
+.cv-container {
+  background: #fff;
+  width: 900px;
+  display: flex;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+  overflow: hidden;
+}
+
+.sidebar {
+  width: 300px;
+  background: linear-gradient(135deg, #00ff99 0%, #00bfff 50%, #ffffff 100%);
+  color: #333;
+  padding: 20px;
+}
+
+.profile-pic {
+  width: 150px;
+  height: 150px;
+  border-radius: 50%;
+  overflow: hidden;
+  margin: 0 auto 20px;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.25), 0 0 30px 10px rgba(0,255,255,0.3);
+}
+
+.profile-pic img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  filter: brightness(1.15) drop-shadow(0 0 12px #00ffea);
+}
+
+.sidebar h2 {
+  text-align: center;
+  margin-bottom: 10px;
+}
+
+.sidebar p.title {
+  text-align: center;
+  font-weight: bold;
+  color: #444;
+}
+
+/* Links area: each link is a circular blue button and the group is centered */
+.links {
+  margin: 12px auto;
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  width: 100%;
+}
+
+.links a {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 56px;
+  height: 56px;
+  border-radius: 50%;
+  background: transparent; /* إزالة الدائرة الزرقاء خلف الصورة */
+  overflow: hidden;
+  text-decoration: none;
+  border: none;
+}
+
+.links img,
+.links svg {
+  width: 80%;
+  height: 80%;
+  object-fit: cover;
+  display: block;
+  border-radius: 50%;
+}
+
+.section {
+  margin-top: 25px;
+}
+
+.section h3 {
+  background-color: #474747;
+  color: #fff;
+  padding: 8px;
+  border-radius: 5px;
+  font-size: 16px;
+}
+
+.contact-info p, .skills p, .languages p, .hobbies p {
+  margin: 8px 0;
+  font-size: 14px;
+}
+
+.bar {
+  height: 8px;
+  background: #ddd;
+  border-radius: 4px;
+  margin-bottom: 10px;
+}
+
+.bar span {
+  display: block;
+  height: 100%;
+  background: #333;
+  border-radius: 4px;
+}
+
+.main {
+  flex: 1;
+  padding: 30px;
+}
+
+.main h1 {
+  margin-bottom: 5px;
+  font-size: 30px;
+}
+
+.main h2 {
+  color: #666;
+  margin-bottom: 20px;
+  font-size: 18px;
+}
+
+.about, .education, .experience {
+  margin-bottom: 30px;
+}
+
+.about p, .education p, .experience p {
+  color: #555;
+  line-height: 1.6;
+}
+
+.item {
+  margin-bottom: 15px;
+}
+
+.item h4 {
+  margin: 0;
+  color: #333;
+  font-size: 16px;
+}
+
+.item span {
+  color: #5eb1ec;
+  font-weight: bold;
+  display: block;
+  margin-bottom: 5px;
+}
+
